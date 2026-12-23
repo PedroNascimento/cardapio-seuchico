@@ -44,6 +44,7 @@ export interface Translation {
 
   // Footer
   footerRights: string;
+  developedBy: string;
 }
 
 export const translations: Record<Locale, Translation> = {
@@ -84,6 +85,7 @@ export const translations: Record<Locale, Translation> = {
     matuta: "Matuta",
     happyDoVei: "Happy do Vêi",
     footerRights: "Todos os direitos reservados.",
+    developedBy: "Desenvolvido por",
   },
   en: {
     siteTitle: "Seu Chico Botequim",
@@ -122,6 +124,7 @@ export const translations: Record<Locale, Translation> = {
     matuta: "Matuta",
     happyDoVei: "Happy Hour",
     footerRights: "All rights reserved.",
+    developedBy: "Developed by",
   },
   es: {
     siteTitle: "Seu Chico Botequim",
@@ -160,6 +163,7 @@ export const translations: Record<Locale, Translation> = {
     matuta: "Matuta",
     happyDoVei: "Happy Hour",
     footerRights: "Todos los derechos reservados.",
+    developedBy: "Desarrollado por",
   },
   fr: {
     siteTitle: "Seu Chico Botequim",
@@ -198,6 +202,7 @@ export const translations: Record<Locale, Translation> = {
     matuta: "Matuta",
     happyDoVei: "Happy Hour",
     footerRights: "Tous droits réservés.",
+    developedBy: "Développé par",
   },
   it: {
     siteTitle: "Seu Chico Botequim",
@@ -236,5 +241,6 @@ export const translations: Record<Locale, Translation> = {
     matuta: "Matuta",
     happyDoVei: "Happy Hour",
     footerRights: "Tutti i diritti riservati.",
+    developedBy: "Sviluppato da",
   },
 };
