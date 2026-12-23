@@ -12,6 +12,8 @@ export interface Translation {
   noChecks: string;
   couvert: string;
   couvertRegular: string;
+  weekendDays: string;
+  couvertWeekend: string;
   couvertSpecial: string;
   specialDays: string;
   perPerson: string;
@@ -54,7 +56,9 @@ export const translations: Record<Locale, Translation> = {
     noChecks: "Não aceitamos cheques",
     couvert: "Couvert",
     couvertRegular: "R$ 15,00",
-    couvertSpecial: "R$ 20,00",
+    weekendDays: "Sex, Sáb e Dom",
+    couvertWeekend: "R$ 20,00",
+    couvertSpecial: "R$ 25,00",
     specialDays: "Dias Especiais",
     perPerson: "por pessoa",
     serviceFee: "Taxa de serviço 10%",
@@ -67,10 +71,10 @@ export const translations: Record<Locale, Translation> = {
     torando: "Torando",
     comGas: "Com Gás",
     whisky: "Whisky",
-    esquentaUrea: "Esquenta Uréa",
-    drinks: "Drinks",
+    esquentaUrea: "Esquenta Urêa",
+    drinks: "Drink's",
     paraDividir: "Para Dividir",
-    tequila: "Chê de Besteira",
+    tequila: "Chêi de Besteira",
     curaRessaca: "Cura Ressaca",
     tilouPagou: "Tilou Pagou",
     extras: "Extras",
@@ -90,7 +94,9 @@ export const translations: Record<Locale, Translation> = {
     noChecks: "We do not accept checks",
     couvert: "Cover Charge",
     couvertRegular: "R$ 15.00",
-    couvertSpecial: "R$ 20.00",
+    weekendDays: "Fri, Sat & Sun",
+    couvertWeekend: "R$ 20.00",
+    couvertSpecial: "R$ 25.00",
     specialDays: "Special Days",
     perPerson: "per person",
     serviceFee: "10% service fee",
@@ -126,7 +132,9 @@ export const translations: Record<Locale, Translation> = {
     noChecks: "No aceptamos cheques",
     couvert: "Cubierto",
     couvertRegular: "R$ 15,00",
-    couvertSpecial: "R$ 20,00",
+    weekendDays: "Vie, Sáb y Dom",
+    couvertWeekend: "R$ 20,00",
+    couvertSpecial: "R$ 25,00",
     specialDays: "Días Especiales",
     perPerson: "por persona",
     serviceFee: "10% de cargo por servicio",
@@ -162,7 +170,9 @@ export const translations: Record<Locale, Translation> = {
     noChecks: "Chèques non acceptés",
     couvert: "Couvert",
     couvertRegular: "R$ 15,00",
-    couvertSpecial: "R$ 20,00",
+    weekendDays: "Ven, Sam et Dim",
+    couvertWeekend: "R$ 20,00",
+    couvertSpecial: "R$ 25,00",
     specialDays: "Jours Spéciaux",
     perPerson: "par personne",
     serviceFee: "10% de frais de service",
@@ -198,7 +208,9 @@ export const translations: Record<Locale, Translation> = {
     noChecks: "Non accettiamo assegni",
     couvert: "Coperto",
     couvertRegular: "R$ 15,00",
-    couvertSpecial: "R$ 20,00",
+    weekendDays: "Ven, Sab e Dom",
+    couvertWeekend: "R$ 20,00",
+    couvertSpecial: "R$ 25,00",
     specialDays: "Giorni Speciali",
     perPerson: "a persona",
     serviceFee: "10% di servizio",
